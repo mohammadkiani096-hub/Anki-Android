@@ -12,12 +12,10 @@ import android.view.View
 import android.widget.LinearLayout
 import androidx.annotation.VisibleForTesting
 import com.google.android.material.color.MaterialColors
-import com.ichi2.anki.CollectionManager.TR
 import com.ichi2.anki.common.android.animationEnabled
 import com.ichi2.anki.databinding.ActivityHomescreenBinding
 import com.ichi2.anki.databinding.IncludeFloatingAddButtonBinding
 import com.ichi2.anki.ui.DoubleTapListener
-import com.ichi2.anki.ui.internationalization.sentenceCase
 import timber.log.Timber
 
 class DeckPickerFloatingActionMenu(
@@ -416,7 +414,7 @@ class DeckPickerFloatingActionMenu(
      */
     private fun setCreateDeckButtonLabel() {
         binding.addDeckButton.apply {
-            text = with(context) { TR.sentenceCase.createDeck }
+            text = "ساخت دسته"
             contentDescription = text
             isExtended = true
         }

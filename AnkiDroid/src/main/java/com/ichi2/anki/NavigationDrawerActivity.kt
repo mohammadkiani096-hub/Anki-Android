@@ -37,7 +37,6 @@ import androidx.fragment.app.Fragment
 import androidx.viewbinding.ViewBinding
 import com.google.android.material.color.MaterialColors
 import com.google.android.material.navigation.NavigationView
-import com.ichi2.anki.CollectionManager.TR
 import com.ichi2.anki.IntentHandler.Companion.grantedStoragePermissions
 import com.ichi2.anki.NoteEditorFragment.Companion.NoteEditorCaller
 import com.ichi2.anki.common.android.animationEnabled
@@ -170,8 +169,9 @@ abstract class NavigationDrawerActivity(
         navigationView =
             drawerLayout.findViewById<NavigationView>(R.id.navdrawer_items_container).apply {
                 setNavigationItemSelectedListener(this@NavigationDrawerActivity)
-                menu.findItem(R.id.nav_decks)?.title = TR.actionsDecks()
-                menu.findItem(R.id.nav_stats)?.title = TR.statisticsTitle()
+                menu.findItem(R.id.nav_decks)?.title = "دسته‌ها"
+                menu.findItem(R.id.nav_stats)?.title = "آمار"
+                menu.removeItem(R.id.support_ankidroid)
                 setupDrawerInsets(this)
             }
         val toolbar: Toolbar? = mainView.findViewById(R.id.toolbar)
