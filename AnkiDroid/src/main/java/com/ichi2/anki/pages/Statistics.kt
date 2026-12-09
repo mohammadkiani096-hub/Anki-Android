@@ -56,6 +56,21 @@ class Statistics : PageFragment(R.layout.page_statistics) {
             }
         }
         registerDeckSelectedHandler(action = ::onDeckSelected)
+
+        // تزریق اسکریپت ترجمه به صفحه آمار
+        webViewLayout.postDelayed({
+            try {
+                val jsCode =
+                    resources.assets
+                        .open("stats_translate.js")
+                        .bufferedReader()
+                        .use { it.readText() }
+                webViewLayout.evaluateJavascript(jsCode, null)
+            } catch (e: Exception) {
+                Timber.e(e, "Failed to load translation script")
+            }
+        }, 1500)
+
         requireActivity().launchCatchingTask {
             withProgress {
                 val deckName =
