@@ -536,6 +536,8 @@ open class DeckPicker :
         //  that may have been dismissed. Make this run only once?
         handleStartup()
 
+        VahyamoozUpdateChecker.check(this)
+
         registerReceiver()
 
         // create inherited navigation drawer layout here so that it can be used by parent class

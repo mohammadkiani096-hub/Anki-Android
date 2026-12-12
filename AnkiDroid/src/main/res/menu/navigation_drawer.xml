@@ -22,6 +22,10 @@
             android:icon="@drawable/ic_settings_black"
             android:title="@string/settings"/>
         <item
+            android:id="@+id/nav_check_update"
+            android:icon="@drawable/ic_sync"
+            android:title="بررسی به‌روزرسانی"/>
+        <item
             android:id="@+id/nav_help"
             android:icon="@drawable/ic_help_black"
             android:title="@string/help"/>

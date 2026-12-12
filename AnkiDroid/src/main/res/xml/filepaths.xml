@@ -5,4 +5,5 @@
     <external-path path="." name="photos" />
     <external-files-path name="shared_decks" path="shared_decks" />
     <external-cache-path name="temp-photos" path="temp-photos" />
+    <downloads-path name="downloads" path="." />
 </paths>

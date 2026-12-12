@@ -171,6 +171,7 @@ abstract class NavigationDrawerActivity(
                 setNavigationItemSelectedListener(this@NavigationDrawerActivity)
                 menu.findItem(R.id.nav_decks)?.title = "دسته‌ها"
                 menu.findItem(R.id.nav_stats)?.title = "آمار"
+                menu.findItem(R.id.nav_check_update)?.title = "بررسی به‌روزرسانی"
                 menu.removeItem(R.id.support_ankidroid)
                 setupDrawerInsets(this)
             }
@@ -399,6 +400,16 @@ abstract class NavigationDrawerActivity(
                     R.id.nav_settings -> {
                         Timber.i("Navigating to settings")
                         openSettings()
+                    }
+
+                    R.id.nav_check_update -> {
+                        Timber.i("Checking for Vahyamooz update")
+                        VahyamoozUpdateChecker.check(this@NavigationDrawerActivity, showNoUpdateMessage = true)
+                    }
+
+                    R.id.nav_help -> {
+                        Timber.i("Navigating to help")
+                        showDialogFragment(HelpDialog.newHelpInstance())
                     }
 
                     R.id.nav_help -> {
