@@ -83,10 +83,10 @@ class DeckPickerContextMenu : AnalyticsDialogFragment() {
         fun label(context: Context): String =
             with(context) {
                 when (this@DeckPickerContextMenuOption) {
-                    RENAME_DECK -> TR.sentenceCase.renameDeck
-                    DECK_OPTIONS -> TR.sentenceCase.deckOptions
-                    CUSTOM_STUDY -> TR.sentenceCase.customStudy
-                    DELETE_DECK -> TR.sentenceCase.deleteDeck
+                    RENAME_DECK -> getString(R.string.deck_menu_rename)
+                    DECK_OPTIONS -> getString(R.string.deck_menu_options)
+                    CUSTOM_STUDY -> getString(R.string.deck_menu_custom_study)
+                    DELETE_DECK -> getString(R.string.deck_menu_delete)
                     EXPORT_DECK -> getString(R.string.export_deck)
                     UNBURY -> TR.studyingUnbury()
                     CUSTOM_STUDY_REBUILD -> TR.actionsRebuild()
@@ -95,7 +95,7 @@ class DeckPickerContextMenu : AnalyticsDialogFragment() {
                     CREATE_SHORTCUT -> getString(R.string.create_shortcut)
                     BROWSE_CARDS -> getString(R.string.browse_cards)
                     EDIT_DESCRIPTION -> getString(R.string.edit_deck_description)
-                    ADD_CARD -> TR.actionsAdd()
+                    ADD_CARD -> getString(R.string.deck_menu_add)
                     SCHEDULE_REMINDERS -> getString(R.string.schedule_reminders_do_not_translate)
                 }
             }
