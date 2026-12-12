@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <!-- the root is full-bleed and takes the bottom inset, `intro_content` takes the side insets -->
 <FrameLayout
@@ -88,7 +88,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            android:backgroundTint="@color/material_blue_500"
+            android:backgroundTint="#177245"
             android:minWidth="200dp"
             android:text="@string/intro_get_started"
             app:layout_constraintBottom_toTopOf="@+id/sync_profile"
@@ -100,12 +100,14 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="62dp"
-            android:backgroundTint="@color/material_blue_500"
+            android:backgroundTint="#177245"
             android:minWidth="200dp"
             android:text="@string/intro_sync_from_ankiweb"
+                android:visibility="gone"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 </FrameLayout>
+

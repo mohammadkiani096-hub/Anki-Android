@@ -456,5 +456,10 @@ opening the system text to speech settings fails">Failed to open text to speech 
     <string name="switch_profile" maxLength="41" comment="Title of the screen where the user switches between profiles">Switch profile</string>
     <string name="edit_profile" comment="Content description of the button that edits a profile in the profile list">Edit profile</string>
     <string name="delete_profile" comment="Content description of the button that deletes a profile in the profile list">Delete profile</string>
+    <string name="deck_menu_delete">Delete deck</string>
+    <string name="deck_menu_add">Add</string>
+    <string name="deck_menu_rename">Rename deck</string>
+    <string name="deck_menu_options">Deck options</string>
+    <string name="deck_menu_custom_study">Custom study</string>
 </resources>
 

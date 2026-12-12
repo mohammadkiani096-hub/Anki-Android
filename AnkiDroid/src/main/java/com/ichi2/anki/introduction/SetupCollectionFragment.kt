@@ -42,6 +42,7 @@ class SetupCollectionFragment : Fragment(R.layout.fragment_introduction) {
         setupEdgeToEdge(view)
 
         binding.getStarted.setOnClickListener { setResult(DeckPickerWithNewCollection) }
+        binding.syncProfile.visibility = View.GONE
         binding.syncProfile.setOnClickListener { setResult(SyncFromExistingAccount) }
     }
 
